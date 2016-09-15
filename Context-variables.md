@@ -1,0 +1,3 @@
+# Context variables
+
+Context variables are **wrappers** which allows DSL users to manipulate the state of domain model data like regular variables. They can be seen as JavaScript objects in the global scope.  When using them, they are JavaScript objects. This means that entire JavaScript API is available. Therefore, It would be possible to access to the ```length``` attribute of a ```string``` type property. This being so, these wrappers are in fact Java classes in background.
