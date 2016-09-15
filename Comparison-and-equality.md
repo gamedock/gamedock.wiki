@@ -1,3 +1,1 @@
-# Comparison and equality
-
 Comparing context variables is similar to comparing JavaScript objects. This requires the use of the JavaScript ```==``` operator. However, the comparison basis not to object references but to the data references they wrap. In other words, two context variables are equal if and only if they wrap the same data. Conversely, two context variables are different if and only if they wrap different data. In background, the use of ```==``` operator actually calls the ```equals``` method of the corresponding Java classes.
