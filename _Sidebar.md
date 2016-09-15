@@ -1,4 +1,4 @@
-**[Domain specific language](https://github.com/gamedock/gamedock/wiki/Domain-specific-language)**
+**Domain specific language**
 
 * [Context variables](https://github.com/gamedock/gamedock/wiki/Context-variables)
 * [Mutability and immutability](https://github.com/gamedock/gamedock/wiki/Mutability-and-immutability)
