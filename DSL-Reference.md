@@ -1,5 +1,3 @@
-# DSL Reference
-
 ## Content
 
 - [$cast](#cast)
