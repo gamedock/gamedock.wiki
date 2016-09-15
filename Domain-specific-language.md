@@ -4,7 +4,7 @@ Game Dock defines a **domain-specific language**. This DSL relies on the JavaScr
 
 ## Content
 
-1. [Context variables]()
+1. [Context variables](https://github.com/gamedock/gamedock/wiki/Context-variables)
 2. [Mutability and immutability]()
 3. [Dependency injection]()
 4. [Polymorphism]()
