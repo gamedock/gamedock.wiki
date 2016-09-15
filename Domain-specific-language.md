@@ -1,4 +1,4 @@
-# Domain-specific language
+# Domain specific language
 
 Game Dock defines a **domain-specific language**. This DSL relies on the JavaScript programming language. It shares the same syntax and extends the JavaScript API with new elements. These elements are what Game Dock refers to **context variables**. The domain-specific language provided by the gamification platform was initially defined to write business rules. However, it can also be used to interact with other game mechanics which require the usage of this dedicated language, for example **Leaderboards**.
 
@@ -8,7 +8,7 @@ Game Dock defines a **domain-specific language**. This DSL relies on the JavaScr
 2. [Mutability and immutability]()
 3. [Dependency injection]()
 4. [Polymorphism]()
-5. [The casting operator]()
+5. [The casting operator](https://github.com/gamedock/gamedock/wiki/The-casting-operator)
 6. [Comparison and equality]()
 7. [Nashorn]()
 8. [DSL Reference](https://github.com/gamedock/gamedock/wiki/DSL-Reference)
