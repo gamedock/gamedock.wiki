@@ -1,6 +1,7 @@
 **Game Dock**
 
 * [Domain specific language](https://github.com/gamedock/gamedock/wiki/Domain-specific-language)
+* [RESTful API](https://github.com/gamedock/gamedock/wiki/RESTful-API)
 
 **Domain specific language**
 
