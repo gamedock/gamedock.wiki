@@ -7796,7 +7796,7 @@
         "function () {
           $self.scores.points('Force Point').value -= 5;
         }"
-      ]
+      ],
       "tags": [
         "rule",
         "skywalker",
@@ -8574,7 +8574,7 @@
                   "type": "object"
                 },
                 "items": {
-                  "type": "array"
+                  "type": "array",
                   "items": {
                     "type": "object"
                   }
