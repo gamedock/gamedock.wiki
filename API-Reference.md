@@ -3204,26 +3204,26 @@
         {
           "character": {
             "type": "player",
-            "href": "http://localhost:8080/api/players/1",
-            "name": "Luke Skywalker"
+            "href": "http://localhost:8080/api/players/2",
+            "name": "Anakin Skywalker"
           },
-          "score": 5,
+          "score": 15,
           "captured": {
-            "force": 5
+            "force": 15
           },
           "rank": 1
         },
         {
           "character": {
-            "type": "player,
-            "href": "http://localhost:8080/api/players/2",
-            "name": "Anakin Skywalker"
+            "type": "player",
+            "href": "http://localhost:8080/api/players/1",
+            "name": "Luke Skywalker"
           },
-          "score": 5,
+          "score": 10,
           "captured": {
-            "force": 5
+            "force": 10
           },
-          "rank": 1
+          "rank": 2
         },
         {
           "character": {
@@ -3235,7 +3235,7 @@
           "captured": {
             "force": 5
           },
-          "rank": 1
+          "rank": 3
         }
       ]
     }
