@@ -13,3 +13,14 @@
 * [Comparison and equality](https://github.com/gamedock/gamedock/wiki/Comparison-and-equality)
 * [Nashorn](https://github.com/gamedock/gamedock/wiki/Nashorn)
 * [DSL Reference](https://github.com/gamedock/gamedock/wiki/DSL-Reference)
+
+**RESTful API**
+
+* [Resources]()
+* [URLs structures](https://github.com/gamedock/gamedock/wiki/URLs-structure)
+* [Linked resources](https://github.com/gamedock/gamedock/wiki/Linked-resources)
+* [Authentication](https://github.com/gamedock/gamedock/wiki/Authentication)
+* [HTTP status codes](https://github.com/gamedock/gamedock/wiki/HTTP-status-codes)
+* [Pagination and sorting](https://github.com/gamedock/gamedock/wiki/Pagination-and-sorting)
+* [Validation](https://github.com/gamedock/gamedock/wiki/Validation)
+* [API Reference](https://github.com/gamedock/gamedock/wiki/API-Reference)
