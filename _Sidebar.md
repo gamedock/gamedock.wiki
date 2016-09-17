@@ -17,7 +17,7 @@
 **RESTful API**
 
 * [Resources]()
-* [URLs structures](https://github.com/gamedock/gamedock/wiki/URLs-structure)
+* [URLs structure](https://github.com/gamedock/gamedock/wiki/URLs-structure)
 * [Linked resources](https://github.com/gamedock/gamedock/wiki/Linked-resources)
 * [Authentication](https://github.com/gamedock/gamedock/wiki/Authentication)
 * [HTTP status codes](https://github.com/gamedock/gamedock/wiki/HTTP-status-codes)
