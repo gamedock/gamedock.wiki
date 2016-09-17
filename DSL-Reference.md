@@ -31,13 +31,13 @@ The ```$cast``` context variable is the Game Dock DSL's casting operator. It pro
 
 The following table describes the rules which regulate the possible casting operations on game characters.
 
-|context   |$self|$player|$team|$teammate|$user|
-|----------|-----|-------|-----|---------|-----|
-|$self     |x    |x      |x    |x        |     |
-|$player   |x    |x      |     |         |x    |
-|$team     |x    |       |x    |         |     |
-|$teammate |x    |       |     |x        |x    |
-|$user     |     |       |     |         |     |
+|context   |$character|$player|$team|$teammate|$user|
+|----------|----------|-------|-----|---------|-----|
+|$character|x         |x      |x    |x        |     |
+|$player   |x         |x      |     |         |x    |
+|$team     |x         |       |x    |         |     |
+|$teammate |x         |       |     |x        |x    |
+|$user     |          |       |     |         |     |
 
 Each ```x``` indicates a valid casting operation from a context variable type to another context variable type. The direction of reading is not relevant.
 
